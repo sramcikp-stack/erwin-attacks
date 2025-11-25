@@ -1,8 +1,10 @@
 [
   {
-    "unit": "Špion",
-    "attacker": "Attila",
-    "defender": "sauliusoooo",
-    "arrivalTime": 1737521123
+    "account": "Ludovit",
+    "stone": 2419,
+    "wood": 10960,
+    "iron": 2996,
+    "storage": 18887,
+    "timestamp": "2025-11-25T16:25:01.867Z"
   }
 ]
