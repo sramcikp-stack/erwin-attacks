@@ -1,10 +1,58 @@
 [
   {
+    "account": "Inkvizitor",
+    "stone": 0,
+    "wood": 0,
+    "iron": 0,
+    "storage": 0,
+    "timestamp": "2025-11-21T12:00:00.000Z"
+  },
+  {
+    "account": "Věštec",
+    "stone": 0,
+    "wood": 0,
+    "iron": 0,
+    "storage": 0,
+    "timestamp": "2025-11-21T12:00:00.000Z"
+  },
+  {
+    "account": "Nomád Z Jihu",
+    "stone": 0,
+    "wood": 0,
+    "iron": 0,
+    "storage": 0,
+    "timestamp": "2025-11-21T12:00:00.000Z"
+  },
+  {
+    "account": "Poutník Noci",
+    "stone": 0,
+    "wood": 0,
+    "iron": 0,
+    "storage": 0,
+    "timestamp": "2025-11-21T12:00:00.000Z"
+  },
+  {
+    "account": "Alchymista",
+    "stone": 0,
+    "wood": 0,
+    "iron": 0,
+    "storage": 0,
+    "timestamp": "2025-11-21T12:00:00.000Z"
+  },
+  {
     "account": "Ludovit",
-    "stone": 2419,
-    "wood": 10960,
-    "iron": 2996,
-    "storage": 18887,
-    "timestamp": "2025-11-25T16:25:01.867Z"
+    "stone": 0,
+    "wood": 0,
+    "iron": 0,
+    "storage": 0,
+    "timestamp": "2025-11-21T12:00:00.000Z"
+  },
+  {
+    "account": "BUK",
+    "stone": 0,
+    "wood": 0,
+    "iron": 0,
+    "storage": 0,
+    "timestamp": "2025-11-21T12:00:00.000Z"
   }
 ]
